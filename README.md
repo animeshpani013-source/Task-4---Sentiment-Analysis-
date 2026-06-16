@@ -3,13 +3,13 @@
 
 ---
 
-## 👤 Intern Details
+## 📋 Internship Details
 
 | Field | Details |
 |-------|---------|
-| **Name** | Ankit Tiwary |
-| **Intern ID** | CITS538 |
-| **Company** | CodTech IT Solutions Pvt. Ltd. |
+| **Name** | Animesh Pani |
+| **Company** | CODTECH IT Solutions Pvt. Ltd. |
+| **Intern ID** | CTIS05SL |
 | **Domain** | Data Analytics |
 | **Duration** | 4 Weeks |
 | **Mentor** | Neela Santhosh Kumar |
